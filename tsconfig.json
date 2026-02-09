@@ -1,0 +1,24 @@
+{
+  "files": [],
+  "references": [
+    {
+      "path": "./tsconfig.node.json"
+    },
+    {
+      "path": "./tsconfig.app.json"
+    },
+    {
+      "path": "./tsconfig.vitest.json"
+    }
+  ],
+  "compilerOptions": {
+    "module": "NodeNext",
+    "types": ["vite/client"]
+    // "moduleResolution": "bundler",
+    // "allowImportingTsExtensions": true
+  }
+  // "include": ["src/**/*.ts", "src/**/*.tsx", "src/**/*.vue", "env.d.ts"]
+  // "vueCompilerOptions": {
+  //   "target": 3.3
+  // }
+}
