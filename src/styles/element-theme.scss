@@ -1,0 +1,12 @@
+// src/styles/element-theme.scss
+// 覆盖变量
+@forward 'element-plus/theme-chalk/src/common/var.scss' with (
+  $colors: (
+    'primary': (
+      'base': green,
+    ),
+  )
+);
+
+// 导入所有组件样式
+@use 'element-plus/theme-chalk/src/index.scss' as *;

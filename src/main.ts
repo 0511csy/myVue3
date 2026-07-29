@@ -1,5 +1,5 @@
 import './assets/main.css'
-// import './styles/element/index.scss'
+import './styles/element-theme.scss'
 import ElementPlus from 'element-plus'
 import { createApp } from 'vue'
 import { createPinia } from 'pinia'

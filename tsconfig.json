@@ -13,7 +13,7 @@
   ],
   "compilerOptions": {
     "module": "NodeNext",
-    "types": ["vite/client"]
+    "types": ["vite/client", "element-plus/global"]
     // "moduleResolution": "bundler",
     // "allowImportingTsExtensions": true
   }
